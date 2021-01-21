@@ -5,13 +5,15 @@
 The Geolocation API is a wrapper API that calls the Google Geolocation API to return data as expected.
 
 ### Usage
-Upon doing a post to the `http://127.0.0.1:8000/georesults/` using the following data as example:
+Upon doing a post the API will check if old results exist and return that result, or get new resutls.
+If some of the entries doesn't have existing results it will also add the results to that entry and save it.
+Example: `post` to `http://127.0.0.1:8000/georesults/` using the following data as example:
 ```
 {
 	"apscan_data": [
 		{
 			"band": "2.4",
-			"bssid": "9c:b2:b2:66:c1:be",
+			"bssid": "aa:aa:aa:aa:aa:aa",
 			"channel": "5",
 			"frequency": 2432,
 			"rates": "1.0 - 135.0 Mbps",
