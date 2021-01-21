@@ -26,6 +26,7 @@ Example: `post` to `http://127.0.0.1:8000/georesults/` using the following data 
 			"vendor": "HUAWEI TECHNOLOGIES CO.,LTD",
 			"width": "20"
 		}
+	]
 }
 ```
 This will return the following as an example:
